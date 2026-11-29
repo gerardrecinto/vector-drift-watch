@@ -11,8 +11,7 @@ either crosses a threshold.
 
 Everything in the GIF above runs against a real local Postgres + pgvector
 instance started by `docker-compose.yml`, and the latency numbers are
-measured locally against that single-node container, not a claim about any
-production deployment. The "embedding model version bump" step in the demo
+measured locally against that single-node container. The "embedding model version bump" step in the demo
 is simulated (there's no second real model to swap in here): it takes one
 snapshot with a 3-character n-gram hashing embedder and a second with a
 2-character n-gram version of the same embedder, so the two embeddings are
