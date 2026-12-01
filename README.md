@@ -1,5 +1,7 @@
 # vector-drift-watch
 
+**Live site:** [https://gerardrecinto.github.io/vector-drift-watch/](https://gerardrecinto.github.io/vector-drift-watch/)
+
 CLI and small service that probes a vector store for query latency
 (p50/p95/p99) and embedding drift over time (cosine distance shift between
 snapshots of a fixed query set), and fires a Slack-webhook-shaped alert when
